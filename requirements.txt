@@ -1,0 +1,13 @@
+celery[redis]==5.4.0
+redis==5.0.1
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.25
+pydantic==2.5.0
+feedparser==6.0.11
+httpx==0.26.0
+tenacity==8.2.3
+groq==0.4.2
+loguru==0.7.2
+slack-sdk==3.21.3
+python-dotenv==1.0.0
+playwright==1.41.0
